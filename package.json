@@ -1,0 +1,17 @@
+{
+  "name": "wealth-masters-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "cloudinary": "^2.11.0",
+    "next": "^15.5.0",
+    "nodemailer": "^10.6.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
