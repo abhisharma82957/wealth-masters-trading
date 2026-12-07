@@ -1,0 +1,2 @@
+# Wealth Masters Trading — non-transactional concept
+Install Node.js 20+, run `npm install` then `npm run dev` and open http://localhost:3000. Five pages, original supplied logo, responsive CSS, local scenario calculator and non-submitting form. No backend, payments, WhatsApp forwarding, identity collection or verified regulatory claims. The supplied promotional graphic is not embedded because its custody and security claims conflict with the proposed non-repayment model. Production build has not been tested in this environment.
